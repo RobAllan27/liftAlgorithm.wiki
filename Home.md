@@ -25,8 +25,8 @@ Visual Screens are provided for
 * * * positionFloor;
 
 
-
-# Future Possible Work
-# The lift select buttons are envisaged to be up or down here. In some buildings we have the ablity to select which specific floor we want to go to on (typically on the wall).
-# More testing tools.
-# A logging framework for the various events
+# Future Work
+* The lift select buttons are envisaged to be up or down here. In some buildings we have the ability to select which specific floor we want to go to on (typically on the wall).
+* More testing tools.
+* A logging framework for the various events - this is being added currently.
+* Internationalisation - not strictly necessary but some dates and monetary currency will be added as well.
