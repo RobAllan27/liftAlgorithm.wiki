@@ -18,12 +18,16 @@ The packge includes detailed java documentation to allow for changes and extensi
 
 Visual Screens are provided for
 * The lift
-* * * The number of the lift 
-* * * currentFloor
-* * * movingdirection = 0; // -1 down enroute, 0 stopped, 1 up enroute, -2 down positioning (ie no users), 2 up positioning no users
-* * * queuedFloors
-* * * positionFloor;
+* * The number of the lift 
+* * currentFloor
+* * movingdirection = 0; // -1 down enroute, 0 stopped, 1 up enroute, -2 down positioning (ie no users), 2 up positioning no users
+* * queuedFloors
+* * positionFloor;
 
+Specific Functions Added In
+* Logging Framework
+* Synchronisation and Multi threading
+* Internationalisation
 
 # Future Work
 * The lift select buttons are envisaged to be up or down here. In some buildings we have the ability to select which specific floor we want to go to on (typically on the wall).
